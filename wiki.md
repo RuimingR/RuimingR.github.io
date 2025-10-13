@@ -5,10 +5,10 @@ The reason I chose this topic is that BMW M6 is my favorite car and I luckliy ha
 
  The **BMW M6** is a high-performance grand tourer developed by BMW’s M division, blending *luxury* with *sportscar dynamics*. Known for its powerful V8 and V10 engines across different generations, the M6 delivers exceptional acceleration and handling while maintaining everyday comfort. Designed as both a long-distance cruiser and a track-ready machine, it highlights BMW’s engineering commitment to precision driving. [Learn more here](https://en.wikipedia.org/wiki/BMW_M6).
 
-## How I got a 2013 BMW M6 CP
+## How I got a 2013 BMW M6 CP ?
 As bimmer lover, I really like old BMW M performance cars, like old M3 and M6. While browsing **BMW M3** and **BMW M6** online, there are a few in Seattle. Most of them have a really high mileage and many accidents, especially for Old M3 since bimmers always like to modify and race. Luckily, I found one old M6 on sale. After calling the owner, I got to know he is also from China and we actually lived nearby in China. what a coincidence! After a few discussion, we have this deal.
 
-Here is my car: ![](https://www.h-r.com/wp-content/uploads/2022/11/548.jpg)
+Here is my car: ![](https://drive.google.com/uc?export=download&id=10fiwlxL4kcKmYpvgNtVW7qP6UEZBYC4S)
 
 
 ## Section 2
