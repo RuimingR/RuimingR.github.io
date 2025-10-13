@@ -8,7 +8,7 @@ The reason I chose this topic is that BMW M6 is my favorite car and I luckliy ha
 ## How I got a 2013 BMW M6 CP ?
 As bimmer lover, I really like old BMW M performance cars, like old M3 and M6. While browsing **BMW M3** and **BMW M6** online, there are a few in Seattle. Most of them have a really high mileage and many accidents, especially for Old M3 since bimmers always like to modify and race. Luckily, I found one old M6 on sale. After calling the owner, I got to know he is also from China and we actually lived nearby in China. what a coincidence! After a few discussion, we have this deal.
 
-Here is my car: ![](https://drive.google.com/uc?export=download&id=10fiwlxL4kcKmYpvgNtVW7qP6UEZBYC4S)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_xf2W9enW154UMfJ3kgvW3RnMXsVhdCDnZw&s)
 
 ## Design and Aesthetics
 The BMW M6 stands out not only for its performance but also for its *design philosophy*. Combining elegant lines with an aggressive stance, the M6 reflects BMW’s focus on both aesthetics and aerodynamics. Its lightweight materials, wide body, and iconic kidney grille create a car that turns heads while maximizing efficiency.
