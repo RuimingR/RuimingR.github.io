@@ -1,15 +1,15 @@
-# Topic Title
-![](url for an image about your topic)
+# BMW M6
+![](https://www.h-r.com/wp-content/uploads/2022/11/548.jpg)
 
-A short description / abstract of the topic you choose. For the text here and below, feel free to use **bold** and *italic* fonts, [linked texts](url),  ![images](url), or any other element you think would be helpful for your audience to understand the topic.
+The reason I chose this topic is that BMW M6 is my favorite car and I luckliy happened to own one after a long time searching.
 
+ The **BMW M6** is a high-performance grand tourer developed by BMW’s M division, blending *luxury* with *sportscar dynamics*. Known for its powerful V8 and V10 engines across different generations, the M6 delivers exceptional acceleration and handling while maintaining everyday comfort. Designed as both a long-distance cruiser and a track-ready machine, it highlights BMW’s engineering commitment to precision driving. [Learn more here](https://en.wikipedia.org/wiki/BMW_M6).
 
-## Section 1
-One or several paragraphs. 12123113312312312  testestestestest
-test 1
-test 2wgpojergoiwerhgpiwerhgpwei
-test 3
-test 6 test nimadeasefeagserg
+## How I got a 2013 BMW M6 CP
+As bimmer lover, I really like old BMW M performance cars, like old M3 and M6. While browsing **BMW M3** and **BMW M6** online, there are a few in Seattle. Most of them have a really high mileage and many accidents, especially for Old M3 since bimmers always like to modify and race. Luckily, I found one old M6 on sale. After calling the owner, I got to know he is also from China and we actually lived nearby in China. what a coincidence! After a few discussion, we have this deal.
+
+Here is my car: ![](https://www.h-r.com/wp-content/uploads/2022/11/548.jpg)
+
 
 ## Section 2
 One or several paragraphs.
