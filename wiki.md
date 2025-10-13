@@ -10,23 +10,19 @@ As bimmer lover, I really like old BMW M performance cars, like old M3 and M6. W
 
 Here is my car: ![](https://drive.google.com/uc?export=download&id=10fiwlxL4kcKmYpvgNtVW7qP6UEZBYC4S)
 
+## Design and Aesthetics
+The BMW M6 stands out not only for its performance but also for its *design philosophy*. Combining elegant lines with an aggressive stance, the M6 reflects BMW’s focus on both aesthetics and aerodynamics. Its lightweight materials, wide body, and iconic kidney grille create a car that turns heads while maximizing efficiency.
+### Interior and Comfort
+Inside, the M6 delivers a balance of comfort and sportiness. Luxurious leather seats, advanced infotainment, and driver-focused controls highlight its grand touring identity. At the same time, supportive bolstering and customizable driving modes remind drivers that this machine is engineered for spirited performance and long-distance journeys alike.
 
-## Section 2
-One or several paragraphs.
-### (Optional) Subsection 1
-One or several paragraphs.
-### (Optional) Subsection 2
-One or several paragraphs.
-
-## Section 3
-One or several paragraphs for subsection 3.
+## Performance and Legacy
+Compared to other BMW M models, the **BMW M6** offers a unique blend of *grand touring luxury* and *track-ready performance*. While cars like the M3 and M4 are lighter and more compact, the M6 delivers a stronger emphasis on comfort without compromising speed. Its powerful V10 (in earlier generations) and later twin-turbocharged V8 engines provide breathtaking acceleration, rivaling even BMW’s flagship M5. What makes the M6 special is its ability to serve as both a daily driver and a high-performance machine, a balance that many enthusiasts find unmatched within the M lineup.
 
 ## See also
-- [Resource 1](url)
-- [Resource 2](url)
-- [Resource 3](url)
+- [BMW M Division Overview](https://www.bmw-m.com/en/index.html)  
+- [BMW USA — BMW M Models](https://www.bmwusa.com/vehicles/m-models.html)  
+- [Top Gear BMW M6 Feature](https://www.topgear.com/car-reviews/bmw/m6)
 
 ## References
-1. Reference 1
-2. Reference 2
-3. Reference 3
+1. Car and Driver. (2020). *BMW M6 Review*. Retrieved from https://www.caranddriver.com/bmw/m6  
+2. BMW Blog. (2019). *History of the BMW M6*. Retrieved from https://www.bmwblog.com/tag/bmw-m6/  
